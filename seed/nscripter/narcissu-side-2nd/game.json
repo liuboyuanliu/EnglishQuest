@@ -1,0 +1,42 @@
+{
+  "schema": "megulit.game-diff",
+  "version": 1,
+  "key": "game|pack:7e12c74957075820757fc5f1d33ad8f9d99da11762c408c13a10f33d63f48865",
+  "layer": "game",
+  "source": "official",
+  "status": "verified",
+  "slug": "narcissu-side-2nd",
+  "engine": "ponscripter",
+  "app": "EnglishQuest",
+  "builds": [
+    "eaa81b8338bda74678c45141e8634ed17299e168f7c1c2825669fb3ce9b6df62"
+  ],
+  "sourceLangs": ["en"],
+  "match": {
+    "exe": "narci2.exe",
+    "titles": [
+      "Narcissu Side 2nd",
+      "Narcissu",
+      "narcissu2"
+    ]
+  },
+  "prints": {
+    "script": "7e12c74957075820757fc5f1d33ad8f9d99da11762c408c13a10f33d63f48865",
+    "steam": "264380"
+  },
+  "settings": {
+    "hook": {
+      "engine": "PONScripter",
+      "mode": "direct_hook",
+      "scriptFile": "0.utf",
+      "encoding": "utf-8-sig",
+      "ocrAllowed": false,
+      "preventOcrFallback": true
+    },
+    "reading": {
+      "subtitleBounds": [0.0, 0.5844, 1.0, 0.24],
+      "nativeResolution": [1200, 900],
+      "fontScaleDpiAware": true
+    }
+  }
+}

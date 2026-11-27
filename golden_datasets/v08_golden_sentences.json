@@ -1,0 +1,1783 @@
+[
+  {
+    "id": "S001",
+    "category": "文学性对白",
+    "source": "narcissu",
+    "context_before": [],
+    "sentence": "Certainly, since I was a child, I wasn't on the healthy side.",
+    "reference_zh": "确实，打从小时候起，我的身体就不算健康。",
+    "must_include_any": [
+      "不",
+      "健康"
+    ],
+    "must_not_include": [
+      "在健康的一边"
+    ],
+    "human_verified": false
+  },
+  {
+    "id": "S002",
+    "category": "复合句",
+    "source": "narcissu",
+    "context_before": [
+      "Certainly, since I was a child, I wasn't on the healthy side."
+    ],
+    "sentence": "But even so, I went to grade school normally.",
+    "reference_zh": "但即便如此，我还是像平常一样上了小学。",
+    "must_include_any": [
+      "但",
+      "小学"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S003",
+    "category": "状语从句",
+    "source": "narcissu",
+    "context_before": [
+      "But even so, I went to grade school normally."
+    ],
+    "sentence": "During summer vacation, I played until I was tanned very dark.",
+    "reference_zh": "暑假期间，我一直玩到晒得黝黑。",
+    "must_include_any": [
+      "暑假",
+      "晒"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S004",
+    "category": "省略句",
+    "source": "narcissu",
+    "context_before": [],
+    "sentence": "June, soon after entering middle school.",
+    "reference_zh": "六月，刚升入中学不久。",
+    "must_include_any": [
+      "六月",
+      "中学"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S005",
+    "category": "定语从句",
+    "source": "narcissu",
+    "context_before": [
+      "June, soon after entering middle school."
+    ],
+    "sentence": "The day after we ordered swimsuits for the swimming class that would start next month.",
+    "reference_zh": "就在我们为下个月开始的游泳课订购泳衣的第二天。",
+    "must_include_any": [
+      "游泳",
+      "泳衣"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S006",
+    "category": "文学性对白",
+    "source": "narcissu",
+    "context_before": [],
+    "sentence": "In the midst of that pure white sky of the rainy season.",
+    "reference_zh": "在梅雨季那片纯白的天空之下。",
+    "must_include_any": [
+      "白",
+      "天空"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S007",
+    "category": "简单句",
+    "source": "narcissu",
+    "context_before": [],
+    "sentence": "In the beginning, everyone in the class came to visit me each day.",
+    "reference_zh": "起初，班里的每个人每天都会来看望我。",
+    "must_include_any": [
+      "看望",
+      "班"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S008",
+    "category": "状语从句",
+    "source": "narcissu",
+    "context_before": [
+      "In the beginning, everyone in the class came to visit me each day."
+    ],
+    "sentence": "And when I was discharged from the hospital, during the weekends, they would come to my house to play.",
+    "reference_zh": "出院之后，每逢周末，他们还会来我家玩。",
+    "must_include_any": [
+      "出院",
+      "周末"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S009",
+    "category": "简单句",
+    "source": "narcissu",
+    "context_before": [],
+    "sentence": "But, that was just the beginning.",
+    "reference_zh": "但那仅仅只是开始。",
+    "must_include_any": [
+      "但",
+      "开始"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S010",
+    "category": "文学性对白",
+    "source": "narcissu",
+    "context_before": [],
+    "sentence": "Fall came, winter left.",
+    "reference_zh": "秋去冬来。",
+    "must_include_any": [
+      "秋",
+      "冬"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S011",
+    "category": "省略句",
+    "source": "narcissu",
+    "context_before": [
+      "Fall came, winter left."
+    ],
+    "sentence": "Hospitalized, discharged, outpatient care, and then starting again with hospitalization.",
+    "reference_zh": "住院、出院、门诊复查，然后又重新开始住院。",
+    "must_include_any": [
+      "住院",
+      "出院"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S012",
+    "category": "省略句",
+    "source": "narcissu",
+    "context_before": [],
+    "sentence": "At some point, became acquaintances.",
+    "reference_zh": "不知从何时起，变成了点头之交。",
+    "must_include_any": [
+      "熟人",
+      "相识",
+      "点头"
+    ],
+    "must_not_include": [
+      "在某一点上"
+    ],
+    "human_verified": false
+  },
+  {
+    "id": "S013",
+    "category": "省略句",
+    "source": "narcissu",
+    "context_before": [
+      "At some point, became acquaintances."
+    ],
+    "sentence": "And then, turned to strangers.",
+    "reference_zh": "接着，又沦为了陌生人。",
+    "must_include_any": [
+      "陌生人"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S014",
+    "category": "复合句",
+    "source": "narcissu",
+    "context_before": [],
+    "sentence": "With each turning of the seasons, it seemed that I was disappearing from their memories.",
+    "reference_zh": "随着季节一次次更替，我仿佛正从他们的记忆中渐渐消失。",
+    "must_include_any": [
+      "季节",
+      "记忆",
+      "消失"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S015",
+    "category": "口语对白",
+    "source": "narcissu",
+    "context_before": [],
+    "sentence": "It looks like it makes them uncomfortable.",
+    "reference_zh": "看起来，这让他们感到不自在。",
+    "must_include_any": [
+      "不舒服",
+      "不自在",
+      "不安"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S016",
+    "category": "定语从句",
+    "source": "narcissu",
+    "context_before": [],
+    "sentence": "For those who live normally, my very existence.",
+    "reference_zh": "对于正常生活的人来说，仅仅是我的存在本身。",
+    "must_include_any": [
+      "正常",
+      "存在"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S017",
+    "category": "文学性对白",
+    "source": "narcissu",
+    "context_before": [],
+    "sentence": "That's why I seem to have been erased.",
+    "reference_zh": "正因如此，我才仿佛被抹去了一般。",
+    "must_include_any": [
+      "抹去",
+      "擦掉",
+      "删除",
+      "清除"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S018",
+    "category": "固定搭配",
+    "source": "narcissu",
+    "context_before": [
+      "Numerous seasons, white overcast skies."
+    ],
+    "sentence": "The need to exchange words with anyone.",
+    "reference_zh": "与任何人交谈的必要。",
+    "must_include_any": [
+      "交谈",
+      "交流",
+      "说话"
+    ],
+    "must_not_include": [
+      "交换言论",
+      "交换词汇"
+    ],
+    "human_verified": false
+  },
+  {
+    "id": "S019",
+    "category": "固定搭配",
+    "source": "narcissu",
+    "context_before": [],
+    "sentence": "My English textbook, from my first year midterms onwards, remained brand new.",
+    "reference_zh": "我的英语课本，从一年级期中考试之后就一直崭新如初。",
+    "must_include_any": [
+      "英语",
+      "新"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S020",
+    "category": "跨行对白",
+    "source": "narcissu",
+    "context_before": [],
+    "sentence": "It was there\nthat my time seems to have stopped.",
+    "reference_zh": "正是在那里，我的时间仿佛停滞了。",
+    "must_include_any": [
+      "时间",
+      "停"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S021",
+    "category": "简单句",
+    "source": "narcissu",
+    "context_before": [],
+    "sentence": "Eight years later, 2004, early summer.",
+    "reference_zh": "八年后，2004年，初夏。",
+    "must_include_any": [
+      "八年",
+      "夏"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S022",
+    "category": "简单句",
+    "source": "narcissu",
+    "context_before": [],
+    "sentence": "In the driver's license examination area, a large electronic bulletin board was installed.",
+    "reference_zh": "驾照考场里安装了一块巨大的电子公告牌。",
+    "must_include_any": [
+      "电子",
+      "驾照",
+      "考"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S023",
+    "category": "固定搭配",
+    "source": "narcissu",
+    "context_before": [
+      "Hospitalized, discharged, outpatient care."
+    ],
+    "sentence": "He was out of breath by the time he reached the 7th floor.",
+    "reference_zh": "等他到达7楼时，已经气喘吁吁了。",
+    "must_include_any": [
+      "喘",
+      "楼"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S024",
+    "category": "多义词",
+    "source": "narcissu",
+    "context_before": [
+      "Hospitalized, discharged, outpatient care."
+    ],
+    "sentence": "The waiting room was empty except for an old man.",
+    "reference_zh": "候诊室里空无一人，只有一位老人。",
+    "must_include_any": [
+      "候诊室",
+      "老人"
+    ],
+    "must_not_include": [
+      "候车室",
+      "是空的"
+    ],
+    "human_verified": false
+  },
+  {
+    "id": "S025",
+    "category": "文学性对白",
+    "source": "narcissu",
+    "context_before": [],
+    "sentence": "She stood still by the window, watching the snow fall.",
+    "reference_zh": "她静静地站在窗边，看着雪花飘落。",
+    "must_include_any": [
+      "窗",
+      "雪"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S026",
+    "category": "习语",
+    "source": "curated",
+    "context_before": [
+      "The stage curtain is about to rise."
+    ],
+    "sentence": "Break a leg tonight!",
+    "reference_zh": "祝你今晚演出顺利！",
+    "must_include_any": [
+      "祝",
+      "顺利",
+      "好运"
+    ],
+    "must_not_include": [
+      "打断",
+      "腿"
+    ],
+    "human_verified": false
+  },
+  {
+    "id": "S027",
+    "category": "习语",
+    "source": "curated",
+    "context_before": [
+      "Welcome to our little cafe."
+    ],
+    "sentence": "This cup of coffee is on the house.",
+    "reference_zh": "这杯咖啡算店里免费招待的。",
+    "must_include_any": [
+      "免费",
+      "招待",
+      "请"
+    ],
+    "must_not_include": [
+      "在房子上"
+    ],
+    "human_verified": false
+  },
+  {
+    "id": "S028",
+    "category": "习语",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "The final exam was a piece of cake for her.",
+    "reference_zh": "期末考试对她来说简直小菜一碟。",
+    "must_include_any": [
+      "小菜一碟",
+      "轻而易举",
+      "容易"
+    ],
+    "must_not_include": [
+      "一块蛋糕"
+    ],
+    "human_verified": false
+  },
+  {
+    "id": "S029",
+    "category": "习语",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "He visits his hometown once in a blue moon.",
+    "reference_zh": "他难得回一次老家。",
+    "must_include_any": [
+      "罕见",
+      "极少",
+      "难得",
+      "千载难逢"
+    ],
+    "must_not_include": [
+      "蓝月亮"
+    ],
+    "human_verified": false
+  },
+  {
+    "id": "S030",
+    "category": "习语",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "She told a funny story to break the ice.",
+    "reference_zh": "她讲了个有趣的故事来打破僵局。",
+    "must_include_any": [
+      "打破",
+      "僵局",
+      "冰"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S031",
+    "category": "习语",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "I'm feeling a bit under the weather today.",
+    "reference_zh": "我今天觉得身体有点不太舒服。",
+    "must_include_any": [
+      "不舒服",
+      "不适",
+      "欠佳"
+    ],
+    "must_not_include": [
+      "天气之下",
+      "天气下面"
+    ],
+    "human_verified": false
+  },
+  {
+    "id": "S032",
+    "category": "习语",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "Sooner or later, the truth will come out.",
+    "reference_zh": "真相迟早会水落石出。",
+    "must_include_any": [
+      "迟早",
+      "早晚",
+      "真相"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S033",
+    "category": "固定搭配",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "I look forward to seeing you again.",
+    "reference_zh": "我期待着再次见到你。",
+    "must_include_any": [
+      "期待",
+      "盼望"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S034",
+    "category": "固定搭配",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "I am used to waking up early.",
+    "reference_zh": "我已经习惯早起了。",
+    "must_include_any": [
+      "习惯",
+      "早起"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S035",
+    "category": "固定句型",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "We used to walk along the river every evening.",
+    "reference_zh": "我们过去每天傍晚都会沿着河边散步。",
+    "must_include_any": [
+      "过去",
+      "曾经",
+      "常"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S036",
+    "category": "固定句型",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "I couldn't help but wonder what she was thinking.",
+    "reference_zh": "我忍不住想知道她当时在想什么。",
+    "must_include_any": [
+      "忍不住",
+      "不禁",
+      "想"
+    ],
+    "must_not_include": [
+      "忍不住想着"
+    ],
+    "human_verified": false
+  },
+  {
+    "id": "S037",
+    "category": "固定句型",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "She couldn't help laughing at the joke.",
+    "reference_zh": "听到这个笑话，她忍不住笑了起来。",
+    "must_include_any": [
+      "忍不住",
+      "笑"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S038",
+    "category": "固定搭配",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "We often take our health for granted until we lose it.",
+    "reference_zh": "我们常常把健康视为理所当然，直到失去才明白。",
+    "must_include_any": [
+      "理所当然",
+      "健康"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S039",
+    "category": "固定搭配",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "She finally made up her mind to leave the hospital.",
+    "reference_zh": "她终于下定决心离开医院。",
+    "must_include_any": [
+      "决心",
+      "医院"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S040",
+    "category": "固定搭配",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "That explanation makes no sense at all.",
+    "reference_zh": "那种解释根本讲不通。",
+    "must_include_any": [
+      "道理",
+      "意义",
+      "讲不通",
+      "不合理"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S041",
+    "category": "动词短语",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "Never give up trying.",
+    "reference_zh": "永远不要放弃尝试。",
+    "must_include_any": [
+      "不要",
+      "放弃"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S042",
+    "category": "动词短语",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "It turned out to be a misunderstanding.",
+    "reference_zh": "结果证明这只是一场误会。",
+    "must_include_any": [
+      "误会",
+      "误解"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S043",
+    "category": "动词短语",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "What is going on here?",
+    "reference_zh": "这里发生什么事了？",
+    "must_include_any": [
+      "发生",
+      "怎么"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S044",
+    "category": "动词短语",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "I want to find out what happened.",
+    "reference_zh": "我想弄清楚到底发生了什么。",
+    "must_include_any": [
+      "查明",
+      "弄清",
+      "知道",
+      "发现"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S045",
+    "category": "动词短语",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "I still can't figure out why he left without saying goodbye.",
+    "reference_zh": "我还是想不通他为什么不辞而别。",
+    "must_include_any": [
+      "不",
+      "为什么"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S046",
+    "category": "动词短语",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "We took a wrong turn and ended up by the sea.",
+    "reference_zh": "我们拐错了弯，结果最后开到了海边。",
+    "must_include_any": [
+      "海",
+      "结果",
+      "最终"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S047",
+    "category": "动词短语",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "We are running out of time.",
+    "reference_zh": "我们的时间不多了。",
+    "must_include_any": [
+      "时间"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S048",
+    "category": "动词短语",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "I don't know how you put up with that noise every day.",
+    "reference_zh": "我真不知道你每天怎么忍受那种噪音的。",
+    "must_include_any": [
+      "忍受",
+      "噪音"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S049",
+    "category": "动词短语",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "She gets along well with everyone in her class.",
+    "reference_zh": "她和班上每个人都相处得很好。",
+    "must_include_any": [
+      "相处",
+      "班"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S050",
+    "category": "动词短语",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "I came across an old photograph while cleaning the room.",
+    "reference_zh": "打扫房间时，我偶然翻出了一张旧照片。",
+    "must_include_any": [
+      "照片",
+      "房间"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S051",
+    "category": "动词短语",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "He couldn't get rid of the feeling that something was wrong.",
+    "reference_zh": "他怎么也摆脱不了那种不对劲的感觉。",
+    "must_include_any": [
+      "摆脱",
+      "感觉"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S052",
+    "category": "动词短语",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "Her grandmother passed away peacefully last winter.",
+    "reference_zh": "她的祖母去年冬天安详离世了。",
+    "must_include_any": [
+      "去世",
+      "离世",
+      "逝世"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S053",
+    "category": "动词短语",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "Everyone was worried when he didn't show up.",
+    "reference_zh": "他没露面时，大家都很担心。",
+    "must_include_any": [
+      "担心",
+      "没"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S054",
+    "category": "动词短语",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "She didn't know how to deal with the silence.",
+    "reference_zh": "她不知道该如何面对这片沉默。",
+    "must_include_any": [
+      "沉默",
+      "处理",
+      "应对",
+      "面对"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S055",
+    "category": "固定搭配",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "Please pay attention to what she is saying.",
+    "reference_zh": "请留心听她在说什么。",
+    "must_include_any": [
+      "注意",
+      "留心"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S056",
+    "category": "宾语从句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "I don't know whether she will come tomorrow.",
+    "reference_zh": "我不知道她明天会不会来。",
+    "must_include_any": [
+      "不知道",
+      "明天"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S057",
+    "category": "宾语从句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "Can you tell me where the station is?",
+    "reference_zh": "你能告诉我车站在哪里吗？",
+    "must_include_any": [
+      "告诉",
+      "车站"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S058",
+    "category": "宾语从句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "He asked me why I had been crying.",
+    "reference_zh": "他问我为什么一直在哭。",
+    "must_include_any": [
+      "问",
+      "哭"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S059",
+    "category": "宾语从句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "I believe that everything will be fine.",
+    "reference_zh": "我相信一切都会好起来的。",
+    "must_include_any": [
+      "相信",
+      "一切"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S060",
+    "category": "宾语从句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "She remembered how quiet the corridor used to be.",
+    "reference_zh": "她还记得走廊过去有多安静。",
+    "must_include_any": [
+      "记得",
+      "走廊",
+      "安静"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S061",
+    "category": "定语从句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "The girl who sat beside me lent me her umbrella.",
+    "reference_zh": "坐在我旁边的女孩把伞借给了我。",
+    "must_include_any": [
+      "女孩",
+      "伞"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S062",
+    "category": "定语从句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "This is the book that changed my life.",
+    "reference_zh": "这就是改变了我一生的那本书。",
+    "must_include_any": [
+      "书",
+      "改变"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S063",
+    "category": "定语从句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "The train which left five minutes ago was the last one.",
+    "reference_zh": "五分钟前开走的那趟火车是末班车。",
+    "must_include_any": [
+      "火车",
+      "最后",
+      "末班"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S064",
+    "category": "定语从句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "I still keep the letter that she wrote before leaving.",
+    "reference_zh": "我还留着她临走前写的那封信。",
+    "must_include_any": [
+      "信",
+      "留",
+      "保留"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S065",
+    "category": "定语从句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "The town where we grew up has changed completely.",
+    "reference_zh": "我们长大的那个小镇已经彻底变了样。",
+    "must_include_any": [
+      "镇",
+      "长大",
+      "变"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S066",
+    "category": "状语从句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "Although it was raining heavily, they kept walking.",
+    "reference_zh": "尽管雨下得很大，他们还是继续往前走。",
+    "must_include_any": [
+      "雨",
+      "走"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S067",
+    "category": "状语从句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "Unless we hurry, we will miss the last bus.",
+    "reference_zh": "除非我们抓紧时间，否则就会错过末班车。",
+    "must_include_any": [
+      "除非",
+      "错过"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S068",
+    "category": "状语从句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "She left early in order to catch the first train.",
+    "reference_zh": "为了赶上头班车，她很早就出发了。",
+    "must_include_any": [
+      "为了",
+      "火车",
+      "车"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S069",
+    "category": "状语从句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "While I was waiting outside, the sky began to clear.",
+    "reference_zh": "我在外面等待时，天空渐渐放晴了。",
+    "must_include_any": [
+      "等",
+      "天"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S070",
+    "category": "状语从句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "Because he had forgotten his key, he waited on the steps.",
+    "reference_zh": "因为他忘了带钥匙，只好在台阶上等着。",
+    "must_include_any": [
+      "钥匙",
+      "等"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S071",
+    "category": "状语从句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "By the time we reached the coast, the sun had already set.",
+    "reference_zh": "等我们到达海岸时，太阳已经落山了。",
+    "must_include_any": [
+      "海",
+      "太阳"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S072",
+    "category": "状语从句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "If it snows tonight, the road will be closed tomorrow.",
+    "reference_zh": "如果今晚下雪，明天这条路就会封闭。",
+    "must_include_any": [
+      "雪",
+      "路"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S073",
+    "category": "状语从句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "Wait here until I come back.",
+    "reference_zh": "在这里等我回来。",
+    "must_include_any": [
+      "等",
+      "回来"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S074",
+    "category": "状语从句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "Ever since that winter, she has hated the smell of hospitals.",
+    "reference_zh": "自从那个冬天以来，她就一直讨厌医院的味道。",
+    "must_include_any": [
+      "冬",
+      "医院"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S075",
+    "category": "复合句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "Not only did he remember my name, but he also kept my notebook.",
+    "reference_zh": "他不仅记得我的名字，还一直留着我的笔记本。",
+    "must_include_any": [
+      "不仅",
+      "名字",
+      "笔记本"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S076",
+    "category": "倒装句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "Never have I seen such a quiet winter morning.",
+    "reference_zh": "我从未见过如此宁静的冬日清晨。",
+    "must_include_any": [
+      "从没",
+      "从未",
+      "冬"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S077",
+    "category": "倒装句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "Rarely does she speak about her past.",
+    "reference_zh": "她很少提起自己的过去。",
+    "must_include_any": [
+      "很少",
+      "极少",
+      "过去"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S078",
+    "category": "倒装句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "Only then did I realize how lonely she had been.",
+    "reference_zh": "直到那时，我才意识到她曾有多孤独。",
+    "must_include_any": [
+      "才",
+      "孤独"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S079",
+    "category": "倒装句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "Seldom have we experienced such a gentle breeze.",
+    "reference_zh": "我们很少感受到如此轻柔的微风。",
+    "must_include_any": [
+      "很少",
+      "风"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S080",
+    "category": "复合句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "If I were you, I wouldn't give up so easily.",
+    "reference_zh": "如果我是你，我不会这么轻易放弃。",
+    "must_include_any": [
+      "如果",
+      "不会",
+      "放弃"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S081",
+    "category": "复合句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "I wish I had told her the truth earlier.",
+    "reference_zh": "我真希望自己早点把真相告诉她。",
+    "must_include_any": [
+      "希望",
+      "真相"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S082",
+    "category": "复合句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "Without your help, I would have failed.",
+    "reference_zh": "要是没有你的帮助，我早就失败了。",
+    "must_include_any": [
+      "没有",
+      "帮助",
+      "失败"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S083",
+    "category": "疑问句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "Isn't it strange how quickly the seasons pass?",
+    "reference_zh": "季节过得这么快，难道不觉得奇怪吗？",
+    "must_include_any": [
+      "季节",
+      "奇怪"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S084",
+    "category": "疑问句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "Why would anyone want to stay here alone?",
+    "reference_zh": "怎么会有人想一个人待在这里呢？",
+    "must_include_any": [
+      "为什么",
+      "一个人",
+      "独自"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S085",
+    "category": "疑问句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "Have you ever been to the sea in winter?",
+    "reference_zh": "你冬天去过海边吗？",
+    "must_include_any": [
+      "海",
+      "冬"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S086",
+    "category": "疑问句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "Could you keep an eye on my bag for a minute?",
+    "reference_zh": "能帮我看一下包吗？",
+    "must_include_any": [
+      "包"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S087",
+    "category": "否定句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "Nobody answered when I knocked on the door.",
+    "reference_zh": "我敲门时，没有人应声。",
+    "must_include_any": [
+      "没",
+      "敲门"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S088",
+    "category": "否定句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "There is nothing left to say between us.",
+    "reference_zh": "我们之间已经无话可说了。",
+    "must_include_any": [
+      "没",
+      "无"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S089",
+    "category": "否定句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "Neither of us wanted to break the silence.",
+    "reference_zh": "我们俩谁也不想打破这片沉默。",
+    "must_include_any": [
+      "不",
+      "沉默"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S090",
+    "category": "否定句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "This decision has nothing to do with you.",
+    "reference_zh": "这个决定和你毫无关系。",
+    "must_include_any": [
+      "决定",
+      "关系",
+      "无"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S091",
+    "category": "固定句型",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "We'd better leave before it gets dark.",
+    "reference_zh": "天黑之前我们最好先走。",
+    "must_include_any": [
+      "最好",
+      "天黑",
+      "黑"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S092",
+    "category": "固定句型",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "I would rather stay home than go out in the rain.",
+    "reference_zh": "我宁愿待在家里，也不愿冒雨出门。",
+    "must_include_any": [
+      "宁愿",
+      "家",
+      "雨"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S093",
+    "category": "固定句型",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "You were supposed to call me last night.",
+    "reference_zh": "你昨晚本该给我打电话的。",
+    "must_include_any": [
+      "昨晚",
+      "电话"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S094",
+    "category": "固定句型",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "No wonder she looked so tired this morning.",
+    "reference_zh": "难怪她今天早上看起来那么疲惫。",
+    "must_include_any": [
+      "难怪",
+      "累",
+      "疲惫"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S095",
+    "category": "固定搭配",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "I was at a loss for words when I heard the news.",
+    "reference_zh": "听到这个消息时，我一时语塞。",
+    "must_include_any": [
+      "消息"
+    ],
+    "must_not_include": [
+      "亏损"
+    ],
+    "human_verified": false
+  },
+  {
+    "id": "S096",
+    "category": "多义词",
+    "source": "curated",
+    "context_before": [
+      "The train to Tokyo departs from Platform 3."
+    ],
+    "sentence": "The waiting room was crowded with commuters.",
+    "reference_zh": "候车室里挤满了通勤旅客。",
+    "must_include_any": [
+      "候车室"
+    ],
+    "must_not_include": [
+      "候诊室"
+    ],
+    "human_verified": false
+  },
+  {
+    "id": "S097",
+    "category": "多义词",
+    "source": "curated",
+    "context_before": [
+      "Flight JL402 is now boarding at Gate 12."
+    ],
+    "sentence": "The waiting room overlooked the runway.",
+    "reference_zh": "候机室俯瞰着跑道。",
+    "must_include_any": [
+      "候机室"
+    ],
+    "must_not_include": [
+      "候车室"
+    ],
+    "human_verified": false
+  },
+  {
+    "id": "S098",
+    "category": "多义词",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "The waiting room was quiet.",
+    "reference_zh": "等候室很安静。",
+    "must_include_any": [
+      "等候室",
+      "候"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S099",
+    "category": "多义词",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "She looks like her older sister.",
+    "reference_zh": "她长得像她姐姐。",
+    "must_include_any": [
+      "像",
+      "姐"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S100",
+    "category": "多义词",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "I would like a cup of warm tea.",
+    "reference_zh": "我想要一杯热茶。",
+    "must_include_any": [
+      "茶",
+      "想"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S101",
+    "category": "多义词",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "Stand still and don't move.",
+    "reference_zh": "站着别动。",
+    "must_include_any": [
+      "站",
+      "不动",
+      "别动"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S102",
+    "category": "多义词",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "She still remembers that summer afternoon.",
+    "reference_zh": "她仍然记得那个夏日的午后。",
+    "must_include_any": [
+      "仍然",
+      "还",
+      "夏"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S103",
+    "category": "多义词",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "Turn right at the next corner.",
+    "reference_zh": "在下一个路口右转。",
+    "must_include_any": [
+      "右"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S104",
+    "category": "多义词",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "You're right, we shouldn't wait any longer.",
+    "reference_zh": "你说得对，我们不该再等下去了。",
+    "must_include_any": [
+      "对",
+      "正确",
+      "等"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S105",
+    "category": "多义词",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "Come here right now.",
+    "reference_zh": "立刻过来。",
+    "must_include_any": [
+      "立刻",
+      "马上",
+      "现在"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S106",
+    "category": "多义词",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "What do you mean by that?",
+    "reference_zh": "你那话是什么意思？",
+    "must_include_any": [
+      "意思"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S107",
+    "category": "多义词",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "That was a really mean thing to say.",
+    "reference_zh": "说那种话真是太刻薄了。",
+    "must_include_any": [
+      "刻薄",
+      "恶毒",
+      "坏",
+      "卑鄙"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S108",
+    "category": "固定搭配",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "She decided to leave the city for good.",
+    "reference_zh": "她决定永远离开这座城市。",
+    "must_include_any": [
+      "离开",
+      "城市"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S109",
+    "category": "固定搭配",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "He tried in vain to open the locked door.",
+    "reference_zh": "他试图推开那扇锁着的门，却徒劳无功。",
+    "must_include_any": [
+      "门",
+      "徒劳",
+      "白费"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S110",
+    "category": "固定搭配",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "At least we tried our best.",
+    "reference_zh": "至少我们已经尽力了。",
+    "must_include_any": [
+      "至少",
+      "尽力"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S111",
+    "category": "口语对白",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "We walked instead of taking a bus.",
+    "reference_zh": "我们步行去的，没有坐公交车。",
+    "must_include_any": [
+      "走",
+      "步行",
+      "公交",
+      "巴士"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S112",
+    "category": "口语对白",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "Let me know if you change your mind.",
+    "reference_zh": "如果你改变主意了就告诉我。",
+    "must_include_any": [
+      "改变主意",
+      "告诉"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S113",
+    "category": "口语对白",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "Promise me you'll keep in touch.",
+    "reference_zh": "答应我，你会保持联系。",
+    "must_include_any": [
+      "答应",
+      "联系"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S114",
+    "category": "口语对白",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "She fell asleep before the movie ended.",
+    "reference_zh": "电影还没演完她就睡着了。",
+    "must_include_any": [
+      "睡着",
+      "电影"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S115",
+    "category": "口语对白",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "Don't be too hard on yourself; you're only human, after all.",
+    "reference_zh": "别对自己太苛刻，毕竟你只是个普通人。",
+    "must_include_any": [
+      "毕竟",
+      "苛刻",
+      "严厉"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S116",
+    "category": "简单句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "The morning air felt crisp and cold.",
+    "reference_zh": "清晨的空气清新而寒冷。",
+    "must_include_any": [
+      "空气",
+      "冷"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S117",
+    "category": "简单句",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "A silver car was parked beside the gate.",
+    "reference_zh": "大门旁边停着一辆银色轿车。",
+    "must_include_any": [
+      "银",
+      "车"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S118",
+    "category": "跨行对白",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "In spite of the cold,\nshe opened the window to hear the sea.",
+    "reference_zh": "尽管天气很冷，她还是打开窗户去听海浪的声音。",
+    "must_include_any": [
+      "冷",
+      "窗",
+      "海"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S119",
+    "category": "文学性对白",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "The white curtains swayed gently in the afternoon breeze.",
+    "reference_zh": "白色的窗帘在午后的微风中轻轻摇曳。",
+    "must_include_any": [
+      "白",
+      "窗帘",
+      "风"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  },
+  {
+    "id": "S120",
+    "category": "文学性对白",
+    "source": "curated",
+    "context_before": [],
+    "sentence": "Even after all these years, the scent of narcissus still brings back memories.",
+    "reference_zh": "即便过了这么多年，水仙花的香气依然会唤起回忆。",
+    "must_include_any": [
+      "年",
+      "回忆",
+      "记忆"
+    ],
+    "must_not_include": [],
+    "human_verified": false
+  }
+]

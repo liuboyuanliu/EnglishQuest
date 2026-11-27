@@ -1,0 +1,24 @@
+{
+  "schema": "megulit.game-diff",
+  "version": 1,
+  "key": "eaa81b8338bda74678c45141e8634ed17299e168f7c1c2825669fb3ce9b6df62",
+  "layer": "version",
+  "source": "official",
+  "exe": "narci2.exe",
+  "engine": "ponscripter",
+  "app": "EnglishQuest",
+  "prints": {
+    "exe": "eaa81b8338bda74678c45141e8634ed17299e168f7c1c2825669fb3ce9b6df62",
+    "pe_architecture": "x86"
+  },
+  "settings": {
+    "hook": {
+      "engine": "PONScripter2",
+      "hookCode": "HB4@469460",
+      "hookAddress": "0x00469460",
+      "lunaStream": {"name": "PONScripter2", "ctx": "377AE", "ctx2": "0"},
+      "targetFunction": "__ZN7Bstrlib8CBString3addEPKci",
+      "ocrAllowed": false
+    }
+  }
+}

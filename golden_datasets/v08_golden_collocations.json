@@ -1,0 +1,365 @@
+[
+  {
+    "id": "C01",
+    "sentence": "The need to exchange words with anyone.",
+    "query_word": "exchange",
+    "expected_phrase": "exchange words",
+    "expected_category": "固定搭配",
+    "forbidden_pollutants": [
+      "exchange tax",
+      "exchange area"
+    ],
+    "human_verified": false
+  },
+  {
+    "id": "C02",
+    "sentence": "I look forward to seeing you again.",
+    "query_word": "look",
+    "expected_phrase": "look forward to",
+    "expected_category": "固定搭配",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C03",
+    "sentence": "I couldn't help but wonder what she was thinking.",
+    "query_word": "help",
+    "expected_phrase": "couldn't help but",
+    "expected_category": "固定句型",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C04",
+    "sentence": "She couldn't help laughing at the joke.",
+    "query_word": "help",
+    "expected_phrase": "couldn't help laughing",
+    "expected_category": "固定句型",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C05",
+    "sentence": "I am used to waking up early.",
+    "query_word": "used",
+    "expected_phrase": "am used to",
+    "expected_category": "固定搭配",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C06",
+    "sentence": "We used to walk along the river every evening.",
+    "query_word": "used",
+    "expected_phrase": "used to walk",
+    "expected_category": "固定句型",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C07",
+    "sentence": "Never give up trying.",
+    "query_word": "give",
+    "expected_phrase": "give up",
+    "expected_category": "动词短语",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C08",
+    "sentence": "It turned out to be a misunderstanding.",
+    "query_word": "turned",
+    "expected_phrase": "turned out",
+    "expected_category": "动词短语",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C09",
+    "sentence": "What is going on here?",
+    "query_word": "going",
+    "expected_phrase": "going on",
+    "expected_category": "动词短语",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C10",
+    "sentence": "I want to find out what happened.",
+    "query_word": "find",
+    "expected_phrase": "find out",
+    "expected_category": "动词短语",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C11",
+    "sentence": "He was out of breath by the time he reached the 7th floor.",
+    "query_word": "breath",
+    "expected_phrase": "out of breath",
+    "expected_category": "介词搭配",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C12",
+    "sentence": "She left early in order to catch the first train.",
+    "query_word": "order",
+    "expected_phrase": "in order to",
+    "expected_category": "介词搭配",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C13",
+    "sentence": "At least we tried our best.",
+    "query_word": "least",
+    "expected_phrase": "At least",
+    "expected_category": "介词搭配",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C14",
+    "sentence": "We walked instead of taking a bus.",
+    "query_word": "instead",
+    "expected_phrase": "instead of",
+    "expected_category": "介词搭配",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C15",
+    "sentence": "Break a leg tonight!",
+    "query_word": "break",
+    "expected_phrase": "Break a leg",
+    "expected_category": "习语",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C16",
+    "sentence": "This cup of coffee is on the house.",
+    "query_word": "house",
+    "expected_phrase": "on the house",
+    "expected_category": "习语",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C17",
+    "sentence": "He visits his hometown once in a blue moon.",
+    "query_word": "moon",
+    "expected_phrase": "once in a blue moon",
+    "expected_category": "习语",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C18",
+    "sentence": "She told a funny story to break the ice.",
+    "query_word": "ice",
+    "expected_phrase": "break the ice",
+    "expected_category": "习语",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C19",
+    "sentence": "The exam was a piece of cake.",
+    "query_word": "cake",
+    "expected_phrase": "piece of cake",
+    "expected_category": "习语",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C20",
+    "sentence": "I'm feeling a bit under the weather today.",
+    "query_word": "weather",
+    "expected_phrase": "under the weather",
+    "expected_category": "习语",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C21",
+    "sentence": "Sooner or later, the truth will come out.",
+    "query_word": "sooner",
+    "expected_phrase": "Sooner or later",
+    "expected_category": "习语",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C22",
+    "sentence": "He offered to take care of the children.",
+    "query_word": "care",
+    "expected_phrase": "take care of",
+    "expected_category": "固定搭配",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C23",
+    "sentence": "We often take our health for granted.",
+    "query_word": "granted",
+    "expected_phrase": "for granted",
+    "expected_category": "固定搭配",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C24",
+    "sentence": "She finally made up her mind to leave.",
+    "query_word": "mind",
+    "expected_phrase": "made up her mind",
+    "expected_category": "固定搭配",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C25",
+    "sentence": "Please pay attention to what she is saying.",
+    "query_word": "attention",
+    "expected_phrase": "pay attention to",
+    "expected_category": "固定搭配",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C26",
+    "sentence": "That explanation makes no sense at all.",
+    "query_word": "sense",
+    "expected_phrase": "makes no sense",
+    "expected_category": "固定搭配",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C27",
+    "sentence": "Promise me you'll keep in touch.",
+    "query_word": "touch",
+    "expected_phrase": "keep in touch",
+    "expected_category": "固定搭配",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C28",
+    "sentence": "Could you keep an eye on my bag?",
+    "query_word": "eye",
+    "expected_phrase": "keep an eye on",
+    "expected_category": "固定搭配",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C29",
+    "sentence": "She fell asleep before the movie ended.",
+    "query_word": "asleep",
+    "expected_phrase": "fell asleep",
+    "expected_category": "固定搭配",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C30",
+    "sentence": "Let me know if you change your mind.",
+    "query_word": "mind",
+    "expected_phrase": "change your mind",
+    "expected_category": "固定搭配",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C31",
+    "sentence": "Since I was a child, I wasn't on the healthy side.",
+    "query_word": "side",
+    "expected_phrase": "on the healthy side",
+    "expected_category": "固定搭配",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C32",
+    "sentence": "My English textbook remained brand new.",
+    "query_word": "brand",
+    "expected_phrase": "brand new",
+    "expected_category": "固定搭配",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C33",
+    "sentence": "I still can't figure out why he left.",
+    "query_word": "figure",
+    "expected_phrase": "figure out",
+    "expected_category": "动词短语",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C34",
+    "sentence": "We ended up by the sea.",
+    "query_word": "ended",
+    "expected_phrase": "ended up",
+    "expected_category": "动词短语",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C35",
+    "sentence": "We are running out of time.",
+    "query_word": "running",
+    "expected_phrase": "running out of",
+    "expected_category": "动词短语",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C36",
+    "sentence": "I don't know how you put up with that noise.",
+    "query_word": "put",
+    "expected_phrase": "put up with",
+    "expected_category": "动词短语",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C37",
+    "sentence": "She gets along well with everyone.",
+    "query_word": "along",
+    "expected_phrase": "gets along well with",
+    "expected_category": "动词短语",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C38",
+    "sentence": "I came across an old photograph.",
+    "query_word": "across",
+    "expected_phrase": "came across",
+    "expected_category": "动词短语",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C39",
+    "sentence": "He couldn't get rid of the feeling.",
+    "query_word": "rid",
+    "expected_phrase": "get rid of",
+    "expected_category": "动词短语",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  },
+  {
+    "id": "C40",
+    "sentence": "In the midst of that pure white sky of the rainy season.",
+    "query_word": "midst",
+    "expected_phrase": "In the midst of",
+    "expected_category": "介词搭配",
+    "forbidden_pollutants": [],
+    "human_verified": false
+  }
+]
