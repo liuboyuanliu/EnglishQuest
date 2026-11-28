@@ -21,7 +21,12 @@ models/
 runtime/
 components/
 cache/
-diagnostics/
+diagnostics/mouse-input/
+diagnostics/dialogue-overlay/
+diagnostics/hit-test/
+diagnostics/local-models/
+diagnostics/*.jsonl
+diagnostics/*.zip
 logs/
 temp/
 tests/
